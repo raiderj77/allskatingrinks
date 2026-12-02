@@ -25,9 +25,11 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   const { state, slug } = await params;
   const loc = locations.find((l) => l.stateSlug === state && l.slug === slug);
   if (!loc) return {};
+  const where = loc.city ? `${loc.city}, ${loc.state}` : loc.state;
+  const amenityText = loc.amenities && loc.amenities.length > 0 ? ` Amenities listed: ${loc.amenities.join(', ')}.` : '';
   return {
-    title: `${loc.name} ,  Skating Rink in ${loc.state}`,
-    description: `${loc.description.slice(0, 155)}`,
+    title: `${loc.name} in ${where} | Skating Rink Map, Amenities & Nearby Rinks`,
+    description: `${loc.name} is a skating rink in ${where}. See its location map and amenities, plus other rinks nearby.${amenityText}`,
     alternates: { canonical: `https://allskatingrinks.com/${loc.stateSlug}/${loc.slug}` },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   };
