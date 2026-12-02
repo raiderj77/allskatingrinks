@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <meta name="msvalidate.01" content="C4C9B6256BDEDED169E4DE01CA953390" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script defer src="https://yfd-umami.vercel.app/script.js" data-website-id="33fe62d1-006c-44bf-92bf-d09731bd6a6d"></script>
       </head>
       <body>
         <a className="skip-link" href="#main-content">Skip to main content</a>
