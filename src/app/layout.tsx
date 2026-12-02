@@ -59,14 +59,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '2rem', marginBottom: '2.5rem' }}>
               <div>
                 <p style={{ fontFamily: 'var(--font-display)', background: 'linear-gradient(90deg, var(--pink), var(--blue-lt))', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text', fontSize: '1.1rem', marginBottom: '0.75rem' }}>⛸️ All Skating Rinks</p>
-                <p style={{ color: 'var(--mid)', fontSize: '0.875rem', lineHeight: 1.7 }}>Legacy skating-rink location records undergoing source and editorial review.</p>
+                <p style={{ color: 'var(--mid-lt)', fontSize: '0.875rem', lineHeight: 1.7 }}>Legacy skating-rink location records undergoing source and editorial review.</p>
               </div>
             </div>
             <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
-              <p style={{ color: 'var(--charcoal)', fontSize: '0.85rem' }}>© 2026 All Skating Rinks. All rights reserved.</p>
+              <p style={{ color: 'var(--mid-lt)', fontSize: '0.85rem' }}>© 2026 All Skating Rinks. All rights reserved.</p>
               <div style={{ display: 'flex', gap: '1.5rem' }}>
                 {[['Privacy', '/privacy'], ['Terms', '/terms'], ['Contact', '/contact'], ['About', '/about']].map(([l, h]) => (
-                  <a key={h} href={h} style={{ color: 'var(--charcoal)', fontSize: '0.85rem', textDecoration: 'none', fontFamily: 'var(--font-body)' }}>{l}</a>
+                  <a key={h} href={h} style={{ color: 'var(--mid-lt)', fontSize: '0.85rem', textDecoration: 'none', fontFamily: 'var(--font-body)' }}>{l}</a>
                 ))}
               </div>
             </div>

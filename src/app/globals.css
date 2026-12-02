@@ -4,7 +4,7 @@
    ============================================ */
 
 :root {
-  --pink:        #ff1f8e;
+  --pink:        #d6006f;
   --pink-lt:     #ff5aaa;
   --pink-pale:   #fff0f7;
   --blue:        #1f6eff;
@@ -16,6 +16,7 @@
   --mid-dark:    #1a1a2e;
   --charcoal:    #2a2a3e;
   --mid:         #6a6a8a;
+  --mid-lt:      #a8a8c8;
   --cream:       #f8f6ff;
   --ivory:       #fdfcff;
   --white:       #ffffff;
