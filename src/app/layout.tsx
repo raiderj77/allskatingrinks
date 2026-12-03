@@ -66,7 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
               <p style={{ color: 'var(--mid-lt)', fontSize: '0.85rem' }}>© 2026 All Skating Rinks. All rights reserved.</p>
               <div style={{ display: 'flex', gap: '1.5rem' }}>
-                {[['Privacy', '/privacy'], ['Terms', '/terms'], ['Contact', '/contact'], ['About', '/about']].map(([l, h]) => (
+                {[['Privacy', '/privacy'], ['Cookies', '/cookies'], ['Disclosure', '/disclosure'], ['Terms', '/terms'], ['Contact', '/contact'], ['About', '/about']].map(([l, h]) => (
                   <a key={h} href={h} style={{ color: 'var(--mid-lt)', fontSize: '0.85rem', textDecoration: 'none', fontFamily: 'var(--font-body)' }}>{l}</a>
                 ))}
               </div>

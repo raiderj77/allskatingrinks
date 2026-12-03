@@ -3,7 +3,7 @@ import locations from '@/data/locations.json';
 
 const BASE_URL = 'https://allskatingrinks.com';
 
-const STATIC_PATHS = ['', '/about', '/contact'] as const;
+const STATIC_PATHS = ['', '/about', '/contact', '/privacy', '/terms', '/cookies', '/disclosure'] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map((path, index) => ({
