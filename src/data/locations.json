@@ -14274,19 +14274,6 @@
     ]
   },
   {
-    "name": "Ice Skate USA",
-    "slug": "ice-skate-usa",
-    "state": "Texas",
-    "stateSlug": "texas",
-    "city": "Houston",
-    "lat": 29.781337,
-    "lng": -95.542233,
-    "description": "Ice Skate USA is a skating rink in Houston, Texas.",
-    "amenities": [
-      "Skating"
-    ]
-  },
-  {
     "name": "Ice at The Parks",
     "slug": "ice-at-the-parks",
     "state": "Texas",

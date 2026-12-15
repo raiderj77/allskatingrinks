@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
   title: 'All Skating Rinks | Roller & Ice Skating Rinks by State',
-  description: 'Find skating rinks in every state: 1,263 roller rinks and ice rinks with addresses and venue details. Check session times with the rink before you go.',
+  description: 'Find skating rinks in every state: 1,262 roller rinks and ice rinks with addresses and venue details. Check session times with the rink before you go.',
 };
 
 const REGIONS = [

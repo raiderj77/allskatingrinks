@@ -19,7 +19,7 @@ export default function AboutPage() {
       <section style={{ padding: '4rem 1.5rem' }}>
         <div className="container" style={{ maxWidth: '820px' }}>
           <h2 className="section-title">What the current data contains</h2>
-          <p style={{ lineHeight: 1.85, marginBottom: '1rem' }}>The repository contains 1,263 records with a name, state label, latitude, and longitude. Of those, 576 contain a city field and 687 do not. Every record has only the generic amenity value <em>Skating</em>.</p>
+          <p style={{ lineHeight: 1.85, marginBottom: '1rem' }}>The repository contains 1,262 records with a name, state label, latitude, and longitude. Of those, 575 contain a city field and 687 do not. Every record has only the generic amenity value <em>Skating</em>.</p>
           <p style={{ lineHeight: 1.85, marginBottom: '2.5rem' }}>The repository does not document the dataset's original source or collection date. It also does not contain current hours, prices, rink type, rentals, lessons, parties, accessibility, contact information, or operating status.</p>
 
           <h2 className="section-title">What that means for visitors</h2>

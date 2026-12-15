@@ -8,7 +8,7 @@ const nunito = Nunito({ subsets: ['latin'], variable: '--font-body', display: 's
 
 export const metadata: Metadata = {
   title: { template: '%s | All Skating Rinks', default: 'All Skating Rinks | Roller & Ice Skating Rinks by State' },
-  description: 'Find skating rinks in every state: 1,263 roller rinks and ice rinks with addresses and venue details. Check session times with the rink before you go.',
+  description: 'Find skating rinks in every state: 1,262 roller rinks and ice rinks with addresses and venue details. Check session times with the rink before you go.',
   keywords: 'skating rink directory, ice rink records, roller rink records',
   metadataBase: new URL('https://allskatingrinks.com'),
   alternates: { canonical: 'https://allskatingrinks.com' },

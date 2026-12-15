@@ -6,8 +6,8 @@ All Skating Rinks is a legacy skating-location directory undergoing source and e
 
 ## Verified repository facts
 
-- The dataset contains 1,263 records with a name, state label, latitude, and longitude.
-- 576 records contain a city field; 687 do not.
+- The dataset contains 1,262 records with a name, state label, latitude, and longitude.
+- 575 records contain a city field; 687 do not.
 - Every record has only the generic amenity value `Skating`.
 - The repository does not document the original data source or collection date.
 - The dataset does not contain current hours, prices, rink type, rentals, lessons, parties, accessibility, contact details, or operating status.
